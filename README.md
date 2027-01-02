@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️ I’m a passionate and creative developer who enjoys building mobile apps, backend systems, and games. I love learning new technologies, solving problems, and turning ideas into useful digital products. I’m always looking to improve my skills and create software that feels simple, intuitive, and enjoyable to use. Whether I’m working on an app or a game, I enjoy exploring new ideas and bringing them to life. </em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
